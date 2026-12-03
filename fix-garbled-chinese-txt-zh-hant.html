@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="iPhone 開啟中文 TXT 小說出現亂碼的原因，以及兩種解決方法：用 LocalReader 直接開啟（支援 GBK、GB18030、GB2312），或在電腦上轉成 UTF-8。">
+  <title>iPhone 開啟 TXT 小說出現亂碼怎麼辦？GBK、GB2312、Big5 解決方法 - LocalReader</title>
+  <link rel="stylesheet" href="styles.css">
+  <meta name="apple-itunes-app" content="app-id=6816855636">
+  <link rel="canonical" href="https://pumclong.github.io/localreader-pages/fix-garbled-chinese-txt-zh-hant.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LocalReader">
+  <meta property="og:title" content="iPhone 開啟 TXT 小說出現亂碼怎麼辦？GBK、GB2312、Big5 解決方法 - LocalReader">
+  <meta property="og:description" content="iPhone 開啟中文 TXT 小說出現亂碼的原因，以及兩種解決方法：用 LocalReader 直接開啟（支援 GBK、GB18030、GB2312），或在電腦上轉成 UTF-8。">
+  <meta property="og:url" content="https://pumclong.github.io/localreader-pages/fix-garbled-chinese-txt-zh-hant.html">
+  <meta property="og:image" content="https://pumclong.github.io/localreader-pages/app-icon.png">
+  <meta property="og:locale" content="zh_TW">
+  <meta name="twitter:card" content="summary">
+  <link rel="alternate" hreflang="en" href="fix-garbled-chinese-txt.html">
+  <link rel="alternate" hreflang="zh-Hant" href="fix-garbled-chinese-txt-zh-hant.html">
+  <link rel="alternate" hreflang="zh-Hans" href="fix-garbled-chinese-txt-zh-hans.html">
+</head>
+<body>
+  <header>
+    <img src="app-icon.png" alt="LocalReader 圖示" width="64" height="64">
+    <div>
+      <h1>iPhone 開啟 TXT 小說出現亂碼怎麼辦？</h1>
+      <p class="muted">亂碼的原因，以及兩種解決方法。</p>
+    </div>
+  </header>
+  <main>
+    <h2>為什麼會亂碼</h2>
+    <p>TXT 檔案本身不會標明它用哪一種編碼。很多中文小說存成 GBK、GB2312 或 GB18030，而很多 App 預設當成 UTF-8 來讀，結果就顯示成亂七八糟的符號、問號或錯的字。檔案裡的文字通常沒有壞，只是用錯了編碼來讀。</p>
+
+    <h2>方法一：用 LocalReader 直接開啟</h2>
+    <p>匯入 TXT 時，LocalReader 會依序嘗試 UTF-8、UTF-16、GB18030、GBK 和 GB2312，採用第一個能讀出正常文字的編碼。不需要先轉檔。</p>
+    <ol>
+      <li>把檔案存到「檔案」App（iCloud 雲碟或「我的 iPhone」）。</li>
+      <li>打開免費的 <a href="https://apps.apple.com/app/id6816855636">LocalReader</a>，點「匯入書籍」，選擇檔案。</li>
+      <li>打開這本書。文字正常的話，可以直接閱讀，也可以按「聽」離線朗讀。<a href="listen-to-txt-epub-zh-hant.html">操作步驟</a>。</li>
+    </ol>
+
+    <h2>方法二：在電腦上轉成 UTF-8</h2>
+    <p>用檔案實際的編碼重新開啟，再另存成 UTF-8。幾乎所有 App 都能讀 UTF-8。</p>
+    <ul>
+      <li><strong>Mac 的「文字編輯」：</strong>在「開啟」視窗點「選項」，把「純文字編碼」改成能讓文字正常顯示的中文編碼，開啟檔案後，再以 UTF-8 儲存。</li>
+      <li><strong>Visual Studio Code：</strong>點右下角的編碼名稱，選「以編碼重新開啟」，挑一個能顯示正常文字的簡體中文編碼（GBK 或 GB18030），再選「以編碼儲存」和 UTF-8。</li>
+    </ul>
+
+    <h2>舊的繁體中文檔案（Big5）</h2>
+    <p>較舊的繁體中文 TXT 有時是 Big5 編碼。LocalReader 不支援讀取 Big5，請先照方法二轉成 UTF-8，重新開啟時選「繁體中文（Big5）」。</p>
+
+    <h2>還是亂碼？</h2>
+    <p>如果每一種編碼都讀不出正常文字，這個檔案可能已經在先前錯誤的轉換中損壞，無法從這份檔案還原原本的字，請另外找一份。</p>
+
+    <p><a href="https://apps.apple.com/app/id6816855636">在 App Store 取得 LocalReader</a></p>
+    <nav aria-label="網站導覽">
+      <a href="index.html" lang="en">LocalReader Home</a>
+      <a href="listen-to-txt-epub-zh-hant.html" lang="zh-Hant">離線朗讀教學</a>
+      <a href="support.html" lang="en">Support</a>
+      <a href="privacy.html" lang="en">Privacy Policy</a>
+      <a href="fix-garbled-chinese-txt.html" lang="en">English</a>
+      <a href="fix-garbled-chinese-txt-zh-hans.html" lang="zh-Hans">简体中文</a>
+    </nav>
+  </main>
+  <footer>Copyright 2026 Yuefeng Long. All rights reserved.</footer>
+</body>
+</html>

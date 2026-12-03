@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Why Chinese TXT novels show garbled characters on iPhone, and two ways to fix it: open the file in LocalReader, which reads GBK, GB18030 and GB2312, or convert it to UTF-8 on a computer.">
+  <title>Chinese TXT file shows garbled text on iPhone? How to fix it - LocalReader</title>
+  <link rel="stylesheet" href="styles.css">
+  <meta name="apple-itunes-app" content="app-id=6816855636">
+  <link rel="canonical" href="https://pumclong.github.io/localreader-pages/fix-garbled-chinese-txt.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LocalReader">
+  <meta property="og:title" content="Chinese TXT file shows garbled text on iPhone? How to fix it - LocalReader">
+  <meta property="og:description" content="Why Chinese TXT novels show garbled characters on iPhone, and two ways to fix it: open the file in LocalReader, which reads GBK, GB18030 and GB2312, or convert it to UTF-8 on a computer.">
+  <meta property="og:url" content="https://pumclong.github.io/localreader-pages/fix-garbled-chinese-txt.html">
+  <meta property="og:image" content="https://pumclong.github.io/localreader-pages/app-icon.png">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary">
+  <link rel="alternate" hreflang="en" href="fix-garbled-chinese-txt.html">
+  <link rel="alternate" hreflang="zh-Hant" href="fix-garbled-chinese-txt-zh-hant.html">
+  <link rel="alternate" hreflang="zh-Hans" href="fix-garbled-chinese-txt-zh-hans.html">
+</head>
+<body>
+  <header>
+    <img src="app-icon.png" alt="LocalReader app icon" width="64" height="64">
+    <div>
+      <h1>Chinese TXT file shows garbled text on iPhone?</h1>
+      <p class="muted">Why it happens, and two ways to fix it.</p>
+    </div>
+  </header>
+  <main>
+    <h2>Why it happens</h2>
+    <p>A TXT file does not say which character encoding it uses. Many Chinese novels are saved in GBK, GB2312 or GB18030, while many apps assume UTF-8. The app then decodes the bytes the wrong way and shows random symbols, question marks or the wrong characters. The text in the file is usually fine; it is only being read with the wrong encoding.</p>
+
+    <h2>Fix 1: open it in LocalReader</h2>
+    <p>When you import a TXT file, LocalReader tries UTF-8, UTF-16, GB18030, GBK and GB2312 in turn and keeps the first one that gives readable text. There is nothing to convert.</p>
+    <ol>
+      <li>Save the file to the Files app (iCloud Drive or On My iPhone).</li>
+      <li>Open <a href="https://apps.apple.com/app/id6816855636">LocalReader</a> (free), tap Import books, and choose the file.</li>
+      <li>Open the book. If the text looks right, you can read it, or press Listen to hear it offline. <a href="listen-to-txt-epub.html">Step-by-step guide</a>.</li>
+    </ol>
+
+    <h2>Fix 2: convert the file to UTF-8 on a computer</h2>
+    <p>Reopen the file with the encoding it was really saved in, then save it as UTF-8. Almost every app reads UTF-8.</p>
+    <ul>
+      <li><strong>TextEdit on a Mac:</strong> in the Open dialog, click Options, set Plain Text Encoding to the Chinese encoding that makes the text readable, open the file, then save it again with UTF-8.</li>
+      <li><strong>Visual Studio Code:</strong> click the encoding name at the bottom right, choose Reopen with Encoding, pick the Simplified Chinese (GBK or GB18030) encoding that shows readable text, then choose Save with Encoding and UTF-8.</li>
+    </ul>
+
+    <h2>Older Traditional Chinese files (Big5)</h2>
+    <p>Older Traditional Chinese TXT files are sometimes saved in Big5. LocalReader does not read Big5 files, so convert them to UTF-8 first as in Fix 2, choosing Traditional Chinese (Big5) when you reopen the file.</p>
+
+    <h2>Still garbled?</h2>
+    <p>If no encoding gives readable text, the file may have been damaged by an earlier wrong conversion. The original characters cannot be recovered from that copy, so look for another copy of the book.</p>
+
+    <p><a href="https://apps.apple.com/app/id6816855636">Get LocalReader on the App Store</a></p>
+    <nav aria-label="Site navigation">
+      <a href="index.html" lang="en">LocalReader Home</a>
+      <a href="listen-to-txt-epub.html" lang="en">Listening guide</a>
+      <a href="support.html" lang="en">Support</a>
+      <a href="privacy.html" lang="en">Privacy Policy</a>
+      <a href="fix-garbled-chinese-txt-zh-hant.html" lang="zh-Hant">繁體中文</a>
+      <a href="fix-garbled-chinese-txt-zh-hans.html" lang="zh-Hans">简体中文</a>
+    </nav>
+  </main>
+  <footer>Copyright 2026 Yuefeng Long. All rights reserved.</footer>
+</body>
+</html>
